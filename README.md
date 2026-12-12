@@ -10,6 +10,21 @@ Zimbra Open Source Edition (OSE，開源版) 打包安裝檔，採用官方 zm-b
 
 ---
 
+# 延伸外掛：jt-zimbra-plugins
+
+另提供一組 Zimbra 10.1 開源外掛（AGPL-3.0），同時支援 Classic UI 與 Modern UI，**OSE（開源版）與 NE（商業版）皆可使用**：
+
+| 外掛 | 功能 |
+|---|---|
+| jt-zbr-pmg | 整合 Proxmox Mail Gateway 9：在 Zimbra 內查看隔離區、允許／封鎖清單 |
+| jt-zbr-ai | 整合 Ollama／OpenAI API 的 AI 輔助功能 |
+| jt-zbr-kanban | 以看板方式管理 Zimbra 工作（Tasks） |
+| jt-zbr-doc | 整合 OxOOL／WOPI 線上文件編輯 |
+
+介紹、相容版本與安裝說明：https://jasoncheng7115.github.io/jt-zimbra-plugins/zh-TW.html
+
+---
+
 # 環境準備
 
 請依據要打包的目標安裝環境，分別安裝作業系統版本的必要套件，本專案以 Ubuntu 20.04、22.04 為打包目標。
